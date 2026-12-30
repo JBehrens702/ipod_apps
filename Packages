@@ -1,0 +1,14 @@
+Package: com.jon.ipodplanner
+Name: Planner
+Version: 0.1
+Architecture: iphoneos-arm
+Description: Daily agenda for iPod touch 2nd generation (iOS 4), with battery level, brightness and a Microsoft connection test.
+Maintainer: Jon
+Author: Jon
+Section: Productivity
+Priority: optional
+Depends: firmware (>= 4.0)
+Filename: ./planner_0.1_iphoneos-arm.deb
+Size: 16888
+MD5sum: 5e22508bc7207728a6cdb2d7060b5bda
+
